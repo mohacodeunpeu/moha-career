@@ -4,6 +4,8 @@ Portfolio d’Amine Ben Mansour, chargé d’affaires B2B. Le visiteur peut ouvr
 
 ![Bureau parisien en 3D](screenshots/room-1440.png)
 
+[Visiter le portfolio](https://moha-career-2027.netlify.app/) · [Voir le CV](https://moha-career-2027.netlify.app/#cv) · [Essayer Sales Intelligence](https://moha-career-2027.netlify.app/#business)
+
 ## Lancer le projet
 
 Utiliser Node.js 24 et npm depuis la racine du dépôt.
