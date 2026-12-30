@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210">
+<defs>
+ <pattern id="brick" width="14" height="13" patternUnits="userSpaceOnUse"><path d="M5 4v5m3-5v5" stroke="#dfbd80" stroke-width="1"/></pattern>
+ <pattern id="lattice" width="8" height="9" patternUnits="userSpaceOnUse"><path d="m0 0 8 9m0-9L0 9" stroke="#dfbd80" stroke-width=".8"/></pattern>
+ <path id="house" d="M0 0v-42h4l4-16h32l4 16h4V0zM0-42h48M3-38h42M13-58v-7h4v7"/>
+ <g id="block"><use href="#house"/><use href="#house" x="48" transform="scale(.9 1.18)"/><use href="#house" x="91" transform="scale(.95 .85)"/></g>
+ <path id="star" d="M0-5Q0 0-5 0Q0 0 0 5Q0 0 5 0Q0 0 0-5" fill="#efcf98" stroke="none"/>
+</defs>
+<g stroke="#ddb879" stroke-width="1.1" fill="none" stroke-linejoin="round">
+ <circle cx="358" cy="74" r="52" stroke-width=".6"/><circle cx="358" cy="74" r="48" stroke-dasharray="1 3"/>
+ <path d="M70 111h120m-56-9h46m74-28h95m-76-5h32m121 23h106M91 83h66m36-8h32m-22-9h32M68 127h97m293-52h37m-55-23h50" opacity=".55"/>
+ <g fill="url(#brick)" stroke-width=".85"><use href="#block" x="120" y="184"/><use href="#block" x="219" y="184" transform="translate(48 46) scale(.8 .75)"/><use href="#block" x="427" y="184"/></g>
+ <path d="M327 184Q372 135 379 46h7q8 89 53 138h-24q-32-53-66 0z" fill="url(#lattice)" fill-rule="evenodd"/>
+ <path d="M377 46v-8h11v8h-11m5-8V11m-2 17h5M347 152h71v5h-71zM360 124h45v4h-45zM379 58q-4 61-40 125m47-125q4 61 40 125"/>
+ <path d="M27 184H540m-457 5h220m-98 5h214m-273 9h110m101-5h138m-29-8h74"/>
+ <path d="M19 184q38-27 79 0m3 0q38-27 79 0M14 164h180M14 168h180M99 164v-21m-3 0h6l-3-7z"/>
+ <use href="#star" x="278" y="34"/><use href="#star" x="458" y="62"/><use href="#star" x="219" y="93"/><use href="#star" x="488" y="21"/><use href="#star" x="113" y="41"/>
+</g></svg>
